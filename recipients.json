@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Sai",
+        "interview_time": "10:00 AM",
+        "link": "https://meet.com/sai"
+    },
+    {
+        "name": "Rahul",
+        "interview_time": "12:30 PM",
+        "link": "https://meet.com/rahul"
+    },
+    {
+        "name": "Priya",
+        "interview_time": "3:00 PM",
+        "link": "https://meet.com/priya"
+    }
+]
